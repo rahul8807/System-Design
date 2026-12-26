@@ -2,7 +2,9 @@
 
 A single-page study guide for system design interviews, built for Java/Spring developers in banking.
 
-Open `index.html` in any browser. It works offline as one self-contained file.
+**Live site: https://rahul8807.github.io/System-Design/interview-prep-page/**
+
+Or open `index.html` in any browser. It works offline as one self-contained file.
 
 ## What's inside
 
